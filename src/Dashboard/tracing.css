@@ -1,0 +1,27 @@
+.tracing-wrapper {
+    background: #fff;
+    min-height: 100vh;
+}
+
+.tracing-table td,
+.tracing-table th {
+    vertical-align: middle;
+}
+
+.tracing-table tr:hover {
+    background-color: #f1f3f5;
+    cursor: pointer;
+}
+.table-container {
+  overflow-x: auto; /* يسمح بالتمرير الأفقي فقط */
+  overflow-y: hidden;
+}
+
+.table-container::-webkit-scrollbar {
+  display: none; /* لإخفاء شريط التمرير في متصفحات WebKit (Chrome, Safari) */
+}
+
+.table-container {
+  -ms-overflow-style: none; /* لإخفاء شريط التمرير في Internet Explorer و Edge */
+  scrollbar-width: none; /* لإخفاء شريط التمرير في Firefox */
+}

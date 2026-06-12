@@ -1,0 +1,1 @@
+export const baseUrl=`http://10.124.15.7:8000/api`;
